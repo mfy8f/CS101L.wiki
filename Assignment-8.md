@@ -4,3 +4,15 @@ We’re going to work on something that is important to all students, grade weig
 ●When entering scores, it must be a valid number (afloat)and cannot be less than zero.  ( we’ll allow scores greater than 100 however )
 ●If you try to remove a score and it is not in the list of scores, then warn the user that it could not be removed.
 ●If there are no scores for one of the categories, then you can’t calculate the avg, std, etc.  instead display n/a for those values.
+
+![](https://github.com/mfy8f/CS101L/blob/main/Assignment%208/Screenshots/lab%208%2001.JPG)
+
+![](https://github.com/mfy8f/CS101L/blob/main/Assignment%208/Screenshots/Lab%208%2002.JPG)
+
+For working on the code, this time I added lines inside of the code going through my through process, the tutor said that it would be easier to understand when someone else is looking at the code. They also suggested to not use too many variables and to actually have proper names for them. For the code, there are many functions that do different things, I made a quit function to just call in the main code to quit the game. I made an average function to take the average of the scores. There is a prompt function that just calls on the menu and checks to see if the item is inside of the menu or not. Delete score function just checks if a item is not in the list, if it is then it is deleted using else. I use display results to get the average of the lists that I pass through that function in the main code. Math score is the big function, it takes and runs all the finer details of the math that was needed for the section, and then prints it out formatted. It is only called when display is requested. Scores function gets and appends the item to the list that was chosen. 
+
+![](https://github.com/mfy8f/CS101L/blob/main/Assignment%208/Screenshots/lab%208%20%20output%201.JPG)
+
+![](https://github.com/mfy8f/CS101L/blob/main/Assignment%208/Screenshots/lab%208%20output%202.JPG)
+
+Output from the program. It displays the menu and lets you select which option. It could use better indenting so I will attempt to look into that better for the next lab. 
